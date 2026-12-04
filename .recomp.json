@@ -1,0 +1,10 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Ataxx 64",
+  "system": "N64",
+  "type": "decomp",
+  "status": "paused",
+  "project": "ataxx64_remix",
+  "toolchain": "splat",
+  "notes": "Matching progress is 25.82% bytes · 176/306 functions as of December 3, 2026. Work on the listed target is paused. Splat is the planned export layout."
+}
